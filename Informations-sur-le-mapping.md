@@ -1,1 +1,1 @@
-Informations sur le mapping
+Il y a beaucoup de mapping sur le serveur, Certaine choses sont triée dans des dossier et d'autre non a vous de regarder
